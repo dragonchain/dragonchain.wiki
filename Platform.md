@@ -30,4 +30,4 @@ A common interface makes it easier to integrate existing systems, build new feat
 * RestAPI, lightweight JSON payload
 * Data abstraction
 * Transaction Service, Audit Service, Query Service, and Verification Service
-* Full Crypt
+* Full Crypto
