@@ -2,7 +2,7 @@ The Dragonchain Platform encompasses the development of an internal blockchain p
 
 Dragonchain represents a fast-paced emerging technology foundation for segments to integrate with and apply toward identified business problems and use cases. Businesses can develop and track assets more efficiently, deploy the use of cryptographic smart contracts within business workflows to increase efficiency across enterprise systems, and accelerate innovation in the digital guest experience and “Internet of Things”.
 
-# Benefits to Business
+# Benefit to Businesses
 
 There are several classes of use cases currently being explored within Dragonchain, including:
 
