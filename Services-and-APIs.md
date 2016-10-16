@@ -1,4 +1,4 @@
-![](https://github.com/dragonchain/dragonchain/blob/master/images/BUOwnedDeployment.png)
+[[images/BUOwnedDev.png]]
 
 ###Web APIs
 
