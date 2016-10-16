@@ -1,6 +1,6 @@
 ### Component Overview
 
-![](https://github.com/dragonchain/dragonchain/blob/master/images/componentOverview.png)
+[[images/componentOverview.png]]
 
 This is a general rough draft of functionality and APIs that each manager will need to provide.   
 
