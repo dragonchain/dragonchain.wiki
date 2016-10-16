@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/7492322/19414279/5128b8ec-92fc-11e6-8f33-8dcf44657b7b.png)     
+![](https://cloud.githubusercontent.com/assets/7492322/19414411/b5dec0ac-9300-11e6-8f3f-e9d5cc455737.png)   
 
 ###Web APIs
 
