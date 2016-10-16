@@ -8,7 +8,7 @@ Given the current trend in the financial sector, Blockchain technology will be o
 
 Right now, we're looking in several areas across the organization. 
 
-![](https://cloud.githubusercontent.com/assets/7492322/19414267/cf80cb4a-92fb-11e6-87da-cf22f0c86da5.png)
+![](https://github.com/dragonchain/dragonchain/blob/master/images/diagramfromFAQmod.png)
 
 ##Payments Platform
 
@@ -66,12 +66,12 @@ The ability to "push data to the edge" will allow individual systems to gain gre
 &nbsp;&nbsp;&nbsp; - Reach out live to each other system to get that data (and hope that the other systems are operational)    
 &nbsp;&nbsp;&nbsp; - Implement local caching, including the complexity of cache updates for each other system, taking into account data cycle and staleness profiles.    
 
-![](https://cloud.githubusercontent.com/assets/7492322/19414277/1a9956b0-92fc-11e6-97ba-087697c4814d.png)      
+![](https://github.com/dragonchain/dragonchain/blob/master/images/access2remotedata.png)     
 Access to Remote Data - Current State     
 
 With a blockchain platform, a system may instead "subscribe" to a feed of information that is important to its operations.This subscription capability and credential requirements will be controlled by the data producer/owner.   The subscribing system may subscribe based upon verification criteria (e.g. "immediate" or "post Phase 3 verification").   Custom caching implementations are not necessary, as the latest approved state is available locally.   That is, the entire Enterprise could be disconnected or even down, and a service can still operate (with the ability to issue warning after a period of time, or even stop operation at will -- all based upon pre-defined business rules).     
 
-![](https://cloud.githubusercontent.com/assets/7492322/19414299/fbf2826c-92fc-11e6-9e6a-c440b82cdb7f.png)       
+![](https://github.com/dragonchain/dragonchain/blob/master/images/access2datalocalaccess.png)
 Private Blockchain Access to Data (Local Access)    
 
 Blockchain is a groundbreaking technology that has proven radical value in real applications in industry over a relatively short time. In the over 25 years of my software technology career, I've seen no other technology platform approach such power and promise as blockchain and cryptocurrency other than the Internet itself. The combination of decentralized secure and provable state along with system currency features provides unique capabilities that when considered holistically, stand alone among competing technology. That is, it is wrong to consider blockchain vs. database or blockchain vs. caching. One needs to consider the full capability of the platform and how dissimilar applications and services may use a subset of the common platform capabilities to their benefit and interoperate in ways not possible today.
