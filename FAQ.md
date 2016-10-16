@@ -8,7 +8,7 @@ Given the current trend in the financial sector, Blockchain technology will be o
 
 Right now, we're looking in several areas across the organization. 
 
-![](https://github.com/dragonchain/dragonchain/blob/master/images/diagramfromFAQmod.png)
+[[images/BUOwnedDev.png]]
 
 ##Payments Platform
 
