@@ -1,9 +1,11 @@
 [[images/BUOwnedDev.png]]
 
-###Web APIs
+# Web APIs
 
-####Transactions
-#####GET http(s)://{WEB_NODE_HOST}:{PORT}/transaction/{tx_id}?rows=int&offset=int
+## Transactions
+
+### GET http(s)://{WEB_NODE_HOST}:{PORT}/transaction/{tx_id}?rows=int&offset=int
+
 |Parameter  |Param Type | Data Type  | Required   |
 |:---------|:---------|:----------|:----------|
 |tx_id      |path param |UUID        |no          |
@@ -15,7 +17,7 @@
 |transaction_type     |query param   |string      |no     |
 
 ```python
-//Example Response
+// Example Response
 [
     {
         "header": {
@@ -52,7 +54,7 @@ Insert new transaction
 |entity            |json          |string/UUID            |no           |
 
 ```python
-//Example Request Body
+// Example Request Body
 {
   "header": {
     "create_ts": 1432238220,
@@ -72,9 +74,9 @@ Insert new transaction
 }
 ```   
 
-###Block Verification's   
+## Block Verifications
 
-##### GET http(s)://{WEB_NODE_HOST}:{PORT}/transaction/{tx_id}?rows=int&offset=int
+### GET http(s)://{WEB_NODE_HOST}:{PORT}/transaction/{tx_id}?rows=int&offset=int
 
 List of block verification signatures
 
